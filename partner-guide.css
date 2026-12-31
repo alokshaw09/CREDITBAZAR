@@ -1,0 +1,238 @@
+/* Keep the original homepage styling, including the inactive controls. */
+.nav-paused :is(header,main,footer) :is([aria-disabled="true"],:disabled),
+.landing-review main .photo {
+  pointer-events:none;
+  cursor:default;
+  opacity:1;
+}
+.nav-paused #header img { -webkit-user-drag:none }
+.landing-review .productGrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.nav-paused .guide-space{padding-block:clamp(64px,6vw,100px)}
+.guide-space :is(h2,h3),.checklist-block h2{text-wrap:balance}
+.guide-space .kicker,.checklist-block .kicker,.enrol .kicker{font-size:.81rem;letter-spacing:.14em}
+.registration-band{background:var(--cream);padding-block:clamp(54px,5vw,84px)}
+.registration-band.solo{padding-block:clamp(33px,3.4vw,60px)}
+.guide-entrance{overflow:hidden;background:white;border:1px solid #e8d8c8;border-radius:24px;box-shadow:0 15px 54px #4910260a}
+.enrol{display:grid;grid-template-columns:1.12fr 1fr;align-items:stretch}
+.enrol-story{isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(113deg,#420719,#5a0c26);color:white;overflow:hidden}
+.enrol-intro{padding:clamp(35px,3.4vw,58px) clamp(35px,3.7vw,64px) 0;z-index:1}
+.enrol .kicker{color:var(--gold);margin-bottom:20px}
+.enrol :is(h1,h2){color:white;font-size:clamp(2.2rem,3.48vw,3.85rem);line-height:1.1;letter-spacing:-.046em;text-wrap:initial}
+.enrol :is(h1,h2) em{display:block;color:var(--gold)}
+.enrol p{color:#faecde;max-width:51ch;line-height:1.63;font-size:clamp(1rem,1.18vw,1.16rem);margin-top:20px}
+.cityscape{width:100%;height:auto;display:block;margin-top:-4%;mask-image:linear-gradient(transparent 0%,#000 24%);animation:city-drift 16s ease infinite alternate;transform-origin:bottom center}
+@keyframes city-drift{to{transform:scale(1.04)}}
+.enrol-card{align-self:center;padding:clamp(36px,3.2vw,56px) clamp(35px,4.15vw,76px)}
+.enrol-card h3{font:400 clamp(2rem,2.55vw,2.9rem)/1.17 var(--serif);letter-spacing:-.041em;color:var(--deep);margin-bottom:24px}
+.enrol-card fieldset{min-inline-size:0;display:grid;gap:17px}
+.enrol-input{display:grid;gap:7px;color:#422632;font-weight:700;font-size:.94rem}
+.enrol-input b{color:var(--claret)}
+.inset-field{display:flex;align-items:center;position:relative}
+.inset-field svg{position:absolute;left:15px;color:#954461}
+.enrol .enrol-input .inset-field input{background:#fffcf8;min-height:49px;padding-left:46px;border-color:#e0d2ca;box-shadow:none;font-size:1rem}
+.inset-field input::placeholder{color:#827574}
+.enrol .agreement{display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:.91rem;margin-top:4px}
+.agreement button{display:inline;color:var(--claret);text-decoration:underline;text-underline-offset:3px;font:inherit;padding:0}
+.agreement input[type=checkbox]{accent-color:var(--claret);cursor:pointer}
+.enrol-card .agreement label{cursor:pointer}
+.enrol-card .inset-field svg{pointer-events:none}
+.enrol-card .inset-field input:focus{outline:2px solid var(--claret);outline-offset:1px}
+.enrol-card small{line-height:1.5}
+.enrol-card small svg{flex-shrink:0}
+.enrol-card .partner-status{padding:14px 16px;margin-top:12px;background:var(--cream);color:var(--deep);border-left:3px solid var(--claret);font-size:.95rem}
+.enrol-card .partner-status:empty{display:none}
+.partner-notice h2{font-size:2rem}
+.partner-notice p{margin:18px 0 0}
+.partner-faq{max-width:1000px}
+.partner-faq h2{margin-bottom:26px}
+.partner-faq details:first-of-type{border-top:1px solid var(--border)}
+.partner-faq details[open] summary{color:var(--claret)}
+.partner-faq summary{padding:22px 0}
+.partner-faq p{max-width:78ch}
+@media(min-width:1031px) and (max-width:1300px){
+ .nav-paused nav{gap:clamp(11px,1.3vw,17px)}
+ .nav-paused .top{font-size:.9rem;gap:3px}
+ .nav-paused .navrow .brand{width:145px}
+ .nav-paused .navlogin{padding-inline:14px}
+}
+.enrol-card small{margin-top:15px;font-size:.85rem;color:#74615d;display:flex;align-items:center;justify-content:center;gap:7px}
+.network-sample{display:grid;grid-template-columns:.85fr repeat(3,1fr);align-items:center;background:#fffcf7;border-top:1px solid #eaded2;padding:26px 2.6%;gap:1%}
+.example-note{padding-left:7%}
+.example-note strong{color:#66402e;font-size:1rem}
+.number-set{padding-left:13%;display:flex;gap:16px;align-items:center;border-left:1px solid #e5d8c7;color:var(--claret)}
+.number-set strong{font:400 clamp(1.45rem,2.03vw,2.03rem)/1.2 var(--serif);letter-spacing:-.043em;color:var(--deep);white-space:nowrap}
+.network-sample small{margin-top:3px}
+.role-section,.training-block,.checklist-block,.benefits-guide,.earnings-guide{display:grid;grid-template-columns:1fr 1.08fr;gap:8%;align-items:center}
+.role-copy .lead{margin-block:22px 14px}
+.role-offer{border-left:3px solid #d8ae71;padding:5px 0 5px 21px;margin-top:27px}
+.role-offer p,.duty p,.pathway p{margin:6px 0 0;line-height:1.56}
+.role-offer strong{color:var(--claret)}
+.duty{display:flex;gap:19px;align-items:flex-start;padding-block:21px;border-top:1px solid var(--border)}
+.duty:first-child{border:0;padding-top:0}
+.duty:last-child{padding-bottom:0}
+.duty svg{margin-top:1px;color:var(--claret)}
+.duty h3,.pathway h3{font-size:1.16rem;color:#351b25}
+.careers-head{max-width:870px;margin-bottom:37px}
+.careers-head p{font-size:1.1rem}
+.training-block{grid-template-columns:1fr .98fr;gap:7%}
+.training-photo{aspect-ratio:1.23;border-radius:24px}
+.lessons,.pathway,.case-guide ol{padding:0;margin:0;list-style:none}
+.lessons{margin-top:27px}
+.lessons li,.case-guide li{display:flex;gap:13px;align-items:flex-start;line-height:1.55}
+.lessons li{padding-block:14px;border-top:1px solid var(--border);color:var(--muted)}
+.lessons strong{color:var(--text)}
+.lessons svg{margin-top:2px;color:var(--claret)}
+.checklist-block{gap:0;border:1px solid #e4d7ce;border-radius:21px;overflow:hidden;align-items:stretch}
+.checklist-block>div{padding:clamp(26px,3.3vw,52px)}
+.checklist-block h2{font-size:clamp(1.9rem,2.55vw,2.7rem)}
+.doc-rows{margin:27px 0;display:grid;grid-template-columns:1fr 1fr;gap:24px 19px}
+.doc-rows>div{display:flex;align-items:flex-start;gap:13px}
+.doc-rows svg{margin-top:3px;color:var(--claret)}
+.doc-rows small{margin-top:3px}
+.qualifications{background:#fbf5ee}
+.qualifications dl{margin:19px 0 0}
+.qualifications dl div{display:grid;grid-template-columns:28% 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #e9dbcf}
+.qualifications dl div:last-child{border:0;padding-bottom:0}
+.qualifications dt{font-weight:700}
+.qualifications dd{color:var(--muted);margin:0}
+.pathway{display:grid;grid-template-columns:repeat(4,1fr);margin:40px 0 28px}
+.pathway li{position:relative;isolation:isolate;padding-right:10%}
+.pathway li:not(:last-child):before{content:"";position:absolute;background:#d7ad71;height:1px;left:55px;right:0;top:29px;z-index:-1;transform-origin:left}
+.pathway li:not(:last-child):after{content:"";background:#c79653;width:7px;height:7px;transform:rotate(45deg);position:absolute;left:58%;top:26px}
+.milestone{display:grid;place-items:center;border-radius:50%;background:var(--claret);width:58px;height:58px;color:var(--gold);margin-bottom:19px}
+.benefits-guide{grid-template-columns:.81fr 1.56fr;gap:7%}
+.benefits-heading p{font-size:1.06rem}
+.office-image{mix-blend-mode:multiply;max-width:245px;margin:0 auto 0 0}
+.office-image .object{mask-image:radial-gradient(ellipse,black 62%,transparent 76%)}
+.benefit-matrix{display:grid;grid-template-columns:1fr 1fr;gap:0 6%;margin-bottom:14px}
+.benefit-matrix .duty{display:block;padding:20px 0;border-top:1px solid #e5d4c4}
+.benefit-matrix .duty svg{margin:0 0 14px}
+.earnings-guide{grid-template-columns:1fr 1fr}
+.case-guide{background:radial-gradient(ellipse at top right,#761d3b,transparent 77%),var(--deep);color:white;padding:clamp(28px,3.65vw,60px);border-radius:18px}
+.case-guide h3{font:400 clamp(1.7rem,2.15vw,2.45rem)/1.16 var(--serif);letter-spacing:-.038em;color:var(--gold);margin-bottom:22px}
+.case-guide li{padding:9px 0}
+.case-guide svg{color:var(--gold);margin-top:3px}
+@media(min-width:1031px) and (max-width:1160px){
+ .nav-paused nav{gap:clamp(12px,1.4vw,18px)}
+}
+@media(max-width:1100px){
+ .network-sample{padding:22px 2%}
+ .number-set{padding-left:8%;gap:10px}
+ .number-set svg{width:25px}
+ .enrol{grid-template-columns:1fr 1fr}
+ .enrol-story{justify-content:center}
+ .enrol-intro{flex:1}
+ .role-section,.training-block,.earnings-guide,.benefits-guide{gap:5%}
+ .doc-rows{grid-template-columns:1fr;gap:14px}
+ .benefits-guide{grid-template-columns:.7fr 1.45fr}
+ .benefit-matrix .duty{padding-block:16px}
+ .benefit-matrix .duty svg{margin-bottom:8px}
+}
+@media(max-width:950px){
+ .enrol-intro{padding:42px 27px 0}
+ .enrol-card{padding:32px 28px}
+ .network-sample{grid-template-columns:repeat(3,1fr);gap:0}
+ .example-note{grid-column:1/-1;text-align:center;padding:0;margin-bottom:17px}
+ .example-note strong{font-size:.9rem;color:var(--claret)}
+ .example-note small{display:inline;margin-left:7px}
+ .number-set{justify-content:center;padding-left:0}
+ .number-set:nth-child(2){border-left:0}
+ .pathway{grid-template-columns:1fr 1fr;gap:33px 0}
+ .pathway li:nth-child(2):before,.pathway li:nth-child(2):after{display:none}
+ .landing-review .productGrid{gap:9px}
+ .landing-review .pcard h3{font-size:1rem}
+ .benefits-guide{grid-template-columns:1fr;gap:30px}
+ .benefits-heading{position:relative;padding-right:29%}
+ .benefits-heading .office-image{position:absolute;right:0;top:50%;width:23%;transform:translateY(-50%)}
+}
+@media(max-width:820px){
+ .nav-paused .guide-space{padding-block:56px}
+ .role-section,.training-block,.earnings-guide,.checklist-block{grid-template-columns:1fr;gap:30px}
+ .checklist-block{gap:0}
+ .doc-rows{grid-template-columns:1fr 1fr}
+ .training-photo{aspect-ratio:1.75}
+ .landing-review .productGrid{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+ .landing-review .pcard{flex:0 0 calc((100% - 28px)/3)}
+ .enrol{grid-template-columns:1fr}
+ .enrol-story{display:grid;grid-template-columns:1fr 40%;align-items:center}
+ .enrol-intro{padding:34px 0 34px 27px}
+ .cityscape{position:absolute;right:0;bottom:0;width:52%;mask-image:linear-gradient(90deg,transparent,black 35%),linear-gradient(0deg,black 72%,transparent);mask-composite:intersect}
+ .enrol-card{padding:35px 38px}
+}
+@media(max-width:720px){
+ .guide-entrance,.checklist-block{border-radius:17px}
+ .nav-paused .guide-space{padding-block:45px}
+ .landing-review .pcard{flex-basis:calc((100% - 14px)/2);padding-top:9px;padding-bottom:17px}
+ .registration-band,.registration-band.solo{padding-block:33px}
+ .enrol-story{display:flex}
+ .enrol-intro{padding:31px 23px 0}
+ .enrol :is(h1,h2){font-size:clamp(1.96rem,7vw,2.5rem)}
+ .enrol p{margin-top:13px;font-size:1rem}
+ .cityscape{position:static;width:100%;height:clamp(154px,42vw,242px);margin-top:-6px;object-fit:cover;object-position:center 65%;mask-image:linear-gradient(transparent,black 23%);mask-composite:add}
+ .enrol-card{width:100%;padding:26px 21px}
+ .enrol-card h3{font-size:1.77rem;margin-bottom:20px}
+ .enrol-card small{font-size:.79rem}
+ .enrol-card fieldset{gap:14px}
+ .enrol .kicker,.guide-space .kicker,.checklist-block .kicker{font-size:.72rem;letter-spacing:.115em}
+ .network-sample{display:block;padding:19px 22px}
+ .example-note{padding:0 0 13px;margin:0;text-align:left;border-bottom:1px solid #ecdfd2}
+ .example-note small{font-size:.8rem}
+ .number-set,.number-set:nth-child(2){border:0;justify-content:start;margin-top:14px}
+ .number-set span{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1}
+ .number-set strong{font-size:clamp(1.23rem,4.4vw,1.5rem)}
+ .number-set small{font-size:.85rem;text-align:right;margin:0}
+ .number-set svg{width:21px}
+ .benefit-matrix{grid-template-columns:1fr}
+ .careers-head{margin-bottom:23px}
+ .guide-space h2{font-size:clamp(1.94rem,6.3vw,2.36rem)}
+ .duty{gap:13px}
+ .checklist-block>div{padding:26px 20px}
+ .doc-rows{grid-template-columns:1fr;margin:22px 0}
+ .qualifications dl div{grid-template-columns:1fr;gap:3px}
+ .pathway{grid-template-columns:1fr;gap:0;margin:25px 0}
+ .pathway li{padding:0 0 25px 65px;min-height:54px}
+ .pathway li:last-child{padding-bottom:0}
+ .pathway li:not(:last-child):before{display:block;left:23px;width:1px;height:auto;top:44px;bottom:0}
+ .pathway li:not(:last-child):after{display:none}
+ .milestone{width:47px;height:47px;position:absolute;left:0;top:0}
+ .milestone svg{width:22px}
+ .benefits-heading{padding:0}
+ .benefits-heading .office-image{position:static;transform:none;width:min(60%,205px);margin:13px auto 0}
+ .benefits-guide{gap:13px}
+ .benefit-matrix .duty{display:flex;padding-block:19px}
+}
+@media(prefers-reduced-motion:reduce){.cityscape{animation:none}}
+
+.profile-options{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:24px}
+.profile-options button{align-items:center;display:flex;flex-direction:column;color:var(--deep);padding:21px 10px 16px;gap:11px;line-height:1.35;font-size:1rem;font-weight:700;border:1px solid #dfcdbd;background:#fffefd;border-radius:14px;transition:color .2s,background .2s}
+.profile-options button:hover{border-color:var(--claret)}
+.profile-options button[aria-pressed=true]{background:var(--claret);color:white;border-color:var(--claret)}
+.profile-options button[aria-pressed=true] svg{color:var(--gold)}
+#profileInsight{border-left:3px solid #cf9b48;padding:4px 0 4px 22px}
+#profileInsight h3{color:var(--deep)}
+#profileInsight p{margin-top:5px}
+@media(max-width:1020px){.profile-options{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:610px){.profile-options{grid-template-columns:repeat(2,1fr)}.profile-options button{font-size:.93rem;gap:8px;padding:15px 8px}}
+
+/* Show the same Home link on phones without enabling the rest of the menu. */
+@media(max-width:1030px){
+ .nav-paused .partner-header #mobile{display:none}
+ .nav-paused .partner-header #nav{display:flex;margin-left:auto;gap:0}
+ .nav-paused .partner-header #nav>:not(.home-return){display:none}
+ .nav-paused .partner-header .home-return{
+   width:auto;min-width:48px;min-height:44px;padding:10px 6px;
+   border:0;justify-content:center;color:var(--claret);text-decoration:underline;
+   text-underline-offset:4px;text-decoration-color:#c69662;font-size:.96rem
+ }
+}
+@media(max-width:375px){
+ .nav-paused .partner-header .brand{width:clamp(87px,28vw,105px)}
+ .nav-paused .partner-header{gap:6px}
+ .nav-paused .partner-header .navlogin{padding-inline:8px;gap:4px}
+ .nav-paused .partner-header .home-return{font-size:.89rem;padding-inline:3px}
+}
+@media(max-width:335px){.nav-paused .partner-header .navlogin svg{display:none}}
+@media(max-width:345px){
+ .enrol-input input::placeholder{font-size:.875rem}
+ .enrol-card{padding-inline:15px}
+}
